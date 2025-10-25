@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Manual — Proyecto final</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <div class="navbar">
+    <a href="index.html">Planificacion de procesos</a>
+    <a href="semaforo.html">Concurrencia de semaforos</a>
+    <a href="memoria.html">Memoria virtual</a>
+  </div>
+  <div class="main-container">
+    <div class="container">
+      <header>
+        <div class="logo">MP</div>
+        <div>
+          <h1>Manual de usuario - Planificación de procesos FCFS</h1>
+          <p class="lead">Guía rápida para instalar, usar y solucionar problemas del programa.</p>
+        </div>
+      </header>
+
+      <section class="card">
+        <h2>Resumen</h2>
+        <p class="muted">
+          Este programa implementa el algoritmo de planificación FCFS (First Come, First Served), el cual asigna la CPU
+          a
+          los procesos en el orden en que llegan, sin prioridad ni interrupciones.
+          Es una herramienta diseñada para simular y visualizar cómo se gestionan los procesos en un sistema operativo
+          utilizando esta estrategia. El usuario puede ingresar una lista de procesos con sus tiempos de llegada y
+          duración, y el programa calcula automáticamente:
+        </p>
+        <ul>
+          <li>Tiempo de inicio y finalización</li>
+          <li>Tiempo de espera</li>
+          <li>Tiempo de retorno</li>
+          <li>Diagrama de Gantt para representar la ejecución</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Requisitos</h2>
+        <ul>
+          <li>Hardware mínimo: 2 GB RAM, 500 MB espacio libre.</li>
+          <li>Sistema operativo: Windows 10+, macOS 10.14+, Linux (Ubuntu 20.04+).</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Instalación</h2>
+        <p class="muted">Pasos rápidos para instalar el programa.</p>
+        <ol>
+          <li>Descargar el archivo ejecutable.</li>
+          <li>Abrir la consola y ubicarse en la carpeta raíz.</li>
+          <li>Dirigirse a la siguiente ruta: <b>/PlanificadorFCFS/build/Desktop_Qt_5_15_2_GCC_64_bit-Release</b></li>
+          <li>Ejecutar el archivo <b>/PlanificadorFCFS</b></li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>Primeros pasos — Interfaz</h2>
+        <p class="muted">Descripción rápida de la pantalla principal y sus elementos.</p>
+        <div class="grid">
+          <div>
+            <h3>Panel lateral izquierdo</h3>
+            <ul>
+              <li>Agregar proceso: Agrega un nuevo proceso a la pila.</li>
+              <li>Eliminar seleccionado: Elimina un proceso de la pila.</li>
+              <li>Agregar proceso: Limpia completamente la pila.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Panel lateral derecho superior.</h3>
+            <ul>
+              <li>Calcular FCFS: Ejecuta el proceso de cálculos y generación de diagrama de Gantt.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Panel lateral derecho inferior</h3>
+            <ul>
+              <li>Tabla: la tabla muestra valores como el PID, Llegada, Ráfaga, Inicio, FIn, Espera, Retorno</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Panel inferior</h3>
+            <ul>
+              <li>Diagrama: diagrama de Gantt con los resultados del cálculo.</li>
+            </ul>
+          </div>
+        </div>
+        <div style="margin-top:12px" class="screenshot">
+          <img src="./img/manual1.png" alt="">
+        </div>
+      </section>
+    </div>
+  </div>
+</body>
+
+</html>

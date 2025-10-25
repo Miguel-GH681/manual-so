@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Manual — Proyecto final</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <a href="index.html">Planificacion de procesos</a>
+        <a href="semaforo.html">Concurrencia de semaforos</a>
+        <a href="memoria.html">Memoria virtual</a>
+    </div>
+    <div class="main-container">
+        <div class="container">
+            <header>
+                <div class="logo">MP</div>
+                <div>
+                    <h1>Manual de usuario - Memoria Virtual</h1>
+                    <p class="lead">Guía rápida para instalar, usar y solucionar problemas del programa.</p>
+                </div>
+            </header>
+
+            <section class="card">
+                <h2>Resumen</h2>
+                <p class="muted">
+                    El Simulador de Memoria Virtual es una herramienta didáctica diseñada para ilustrar el
+                    funcionamiento del manejo de memoria en sistemas operativos, mostrando cómo se asignan las páginas
+                    de un proceso a los marcos físicos disponibles.
+                    El usuario puede visualizar paso a paso el comportamiento de los algoritmos de reemplazo de página,
+                    observar los fallos de página, y analizar la eficiencia del sistema de memoria bajo diferentes
+                    condiciones.
+                </p>
+
+                <p class="muted">
+                <ul>
+                    <li>
+                        <p>FIFO</p>
+                        <p>
+                            Reemplaza la página que fue cargada primero en memoria.
+                            Ventaja: Fácil de implementar.
+                            Desventaja: No siempre ofrece el mejor rendimiento (puede presentar la anomalía de Belady).
+                        </p>
+                    </li>
+                    <li>
+                        <p>LRU</p>
+                        <p>
+                            Reemplaza la página que no se ha utilizado durante el mayor tiempo.
+                            Ventaja: Más eficiente en la práctica.
+                            Desventaja: Requiere más registros o estructuras de seguimiento.
+                        </p>
+                    </li>
+                    <li>
+                        <p>Optimal</p>
+                        <p>
+                            Reemplaza la página que no será usada por más tiempo en el futuro.
+                            Ventaja: Ofrece el número mínimo posible de fallos de página.
+                            Desventaja: No es implementable en sistemas reales (usa conocimiento futuro).
+                        </p>
+                    </li>
+                </ul>
+                </p>
+            </section>
+
+            <section class="card">
+                <h2>Requisitos</h2>
+                <ul>
+                    <li>Hardware mínimo: 2 GB RAM, 500 MB espacio libre.</li>
+                    <li>Sistema operativo: Windows 10+, macOS 10.14+, Linux (Ubuntu 20.04+).</li>
+                </ul>
+            </section>
+
+            <section class="card">
+                <h2>Instalación</h2>
+                <p class="muted">Pasos rápidos para instalar el programa.</p>
+                <ol>
+                    <li>Descargar el archivo ejecutable.</li>
+                    <li>Abrir la consola y ubicarse en la carpeta raíz.</li>
+                    <li>Dirigirse a la siguiente ruta:
+                        <b>/PlanificadorFCFS/build/Desktop_Qt_5_15_2_GCC_64_bit-Release</b></li>
+                    <li>Ejecutar el archivo <b>/PlanificadorFCFS</b></li>
+                </ol>
+            </section>
+
+            <section class="card">
+                <h2>Primeros pasos — Interfaz</h2>
+                <p class="muted">Descripción rápida de la pantalla principal y sus elementos.</p>
+                <div class="grid">
+                    <div>
+                        <h3>Panel superior.</h3>
+                        <p>Asignación y configuración de valores</p>
+                    </div>
+                    <div>
+                        <h3>Panel inferior.</h3>
+                        <p>Visualizacion de resultados</p>
+                    </div>
+                </div>
+                <div style="margin-top:12px" class="screenshot">
+                    <img src="./img/memoria.png" alt="">
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+
+</html>
